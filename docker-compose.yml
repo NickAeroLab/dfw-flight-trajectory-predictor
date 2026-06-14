@@ -1,0 +1,6 @@
+services:
+  dfw-flight-trajectory-predictor:
+    build: .
+    container_name: dfw-flight-trajectory-predictor
+    ports:
+      - "8503:8503"

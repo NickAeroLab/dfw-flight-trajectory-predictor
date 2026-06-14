@@ -1,0 +1,15 @@
+feature,importance,model
+altitude_ft,0.26772347539024893,gradient_boosting
+y_nm,0.24688677960927244,gradient_boosting
+x_nm,0.24658060113000774,gradient_boosting
+groundspeed_kt,0.2261298502214398,gradient_boosting
+distance_to_dfw_nm,0.00865378374822464,gradient_boosting
+recent_dx_nm_per_min,0.0009714101432481766,gradient_boosting
+bearing_to_dfw_sin,0.0009469818434977744,gradient_boosting
+recent_dy_nm_per_min,0.0008890450230643881,gradient_boosting
+recent_dalt_ft_per_min,0.0005580583114145841,gradient_boosting
+bearing_to_dfw_cos,0.0004033226569887152,gradient_boosting
+recent_dspeed_kt_per_min,0.00011426470252780667,gradient_boosting
+track_sin,8.65215094084437e-05,gradient_boosting
+track_cos,5.0328906688412816e-05,gradient_boosting
+vertical_rate_fpm,5.5768039680950546e-06,gradient_boosting
